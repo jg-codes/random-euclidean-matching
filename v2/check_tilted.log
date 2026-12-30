@@ -1,0 +1,14 @@
+Spherical cap convolution, maximum discrepancy 1.561694057711227e-06
+Circular cap convolution, maximum discrepancy 4.78899542869296e-06
+Finite Poisson configurations, minimum margin 0.024270809385180538
+Witness factors, minimum margins 0.0004894243479834637 3.2526065174565133e-19
+Tilted intensity Jensen, minimum margin 5.9949622440436356e-05
+Rate iteration 2 minimum improvement and margin 2.063577107108694e-06 3.1824639232682885e-09
+Rate iteration 3 minimum improvement and margin 1.8673174118077895e-11 2.640008373168046e-09
+Rate iteration 4 minimum improvement and margin 1.3877787807814457e-16 2.640004235696702e-09
+Planar angular strips, maximum discrepancy 6.661338147750939e-16
+2 D cell mean minima [7.96613098e-05 7.43816015e-06 2.64507187e-07 9.98934186e-12
+ 9.98845368e-12]
+3 D cell mean minima [1.85858530e-05 3.17564995e-06 1.13395981e-06 9.99422684e-12
+ 9.99422684e-12]
+Diagnostic checks passed

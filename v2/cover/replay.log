@@ -1,0 +1,8 @@
+PASS local manifest
+PASS pi, cosine series remainder, mean log lower bound and both normalizations
+PASS positive blocked volume, and growing-band-only case, in 2D and 3D
+PASS radial expense needed on a front-loaded slab
+PASS smoke 2D 552 cells 314758380955026/100000000000000000
+PASS layer 2D 21879 cells 419805859837651/100000000000000000
+PASS smoke 3D 552 cells 252238398167037/100000000000000000
+PASS layer 3D 21879 cells 320580205232090/100000000000000000

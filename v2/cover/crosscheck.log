@@ -1,0 +1,6 @@
+2D rotation_only  float 0.003391373719 difference +2.35617558e-07
+2D mean_loss      float 0.004128704702 difference +2.42300121e-07
+2D floor          float 0.004198303067 difference +2.44468432e-07
+3D rotation_only  float 0.002746181331 difference +2.8307451e-08
+3D mean_loss      float 0.003170692362 difference +2.12146816e-08
+3D floor          float 0.003205823458 difference +2.14053939e-08
