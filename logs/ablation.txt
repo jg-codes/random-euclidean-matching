@@ -1,0 +1,10 @@
+2 main minus base plus old triples 0.274624548407 below open PR
+2 also repeated failures 0.276454410825 above open PR
+2 also witness overlap 0.276927858021 above open PR
+2 all terms 0.277078809465 above open PR
+2 next decimal rejected 0.277078809466
+3 main minus base plus old triples 0.295069844727 above open PR
+3 also repeated failures 0.295879617053 above open PR
+3 also witness overlap 0.296041448490 above open PR
+3 all terms 0.296153568564 above open PR
+3 next decimal rejected 0.296153568565

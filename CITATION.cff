@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the version used and include its Git commit. Computer-assisted, unrefereed. The README describes attribution and AI use."
+type: software
+title: "Counting repeated exclusions and pricing odd triples in random Euclidean matching"
+authors:
+  - family-names: Gast
+    given-names: Johannes
+version: "1.0.0"
+date-released: 2026-12-30
+repository-code: "https://github.com/jg-codes/random-euclidean-matching"
+keywords:
+  - Euclidean matching
+  - stochastic geometry
+  - computer-assisted proof
+  - lower bounds

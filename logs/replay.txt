@@ -1,0 +1,139 @@
+PASS planar.py
+PASS sphere.py
+PASS endpoint.py
+PASS test_triples.py
+PASS finite_audit.py
+PASS endpoint_audit.py
+PASS cut2.py
+PASS check.py
+PASS check_cut2.py
+PASS check_cut3.py
+PASS check_pair.py
+PASS partner_audit.py partners.jsonl
+PASS cut3.py
+PASS partners.py
+PASS best.py
+best.py
+{"dimension": 2, "cells": 985600, "shells": 40, "lower_numerator": 8252544074099, "denominator": 10000000000000000}
+{"dimension": 3, "cells": 985600, "shells": 40, "lower_numerator": 16737827474143, "denominator": 10000000000000000}
+partners.py
+{"d": 2, "N": 144, "M": 32, "gain": "0.00015095144376444", "participation": "0.00082308670441600", "by_sector": {"third": "0.00007841831317531", "other": "0.00004606555282731", "edge-near": "0.00001229193931360", "edge-far": "0.00001054458745240", "short-edge": "0.00000363105099580"}}
+{"d": 3, "N": 144, "M": 32, "gain": "0.00011212007360566", "participation": "0.00210049202406237", "by_sector": {"third": "0.00006225535525001", "other": "0.00002245562183044", "edge-near": "0.00001833039435931", "edge-far": "0.00000585711061105", "short-edge": "0.00000322159155483"}}
+cut2.py
+{"n": 480, "m": 120, "numerator": 18937887830218, "denominator": 10000000000000000}
+sphere.py
+0.9.0
+320 [0.002923575415540485156121 +/- 4.39e-25]
+PASS I_repeat>0.002923575415540485
+planar.py
+0.9.0
+270 180 [0.007319449672898948680175 +/- 2.85e-25]
+PASS I_repeat>0.007319449672898948
+cut3.py
+python-flint 0.9.0
+Half mean nearest distance [0.2769801391825451023505605957 +/- 7.28e-29]
+3D cut 40 [0.0005842709082979215997976889 +/- 5.05e-29]
+PASS cut>0.00058427090829792159 half>0.27698013918254510235
+endpoint.py
+0.9.0
+2 100 100 main [0.157733146785745802729683341 +/- 8.48e-28] err [1.271020901792084304796996245e-10 +/- 7.83e-39] base [0.06253542082198791342236035 +/- 3.33e-27] err [5.463851448502291627364731615e-7 +/- 2.49e-35]
+PASS d=2 I_main>0.157733146 I_base<0.06253597
+3 100 100 main [0.086706074168188108632423571 +/- 2.51e-28] err [3.786084743691809478459977532e-13 +/- 1.82e-41] base [0.027438565143527775481826968 +/- 2.79e-28] err [3.265416079165903577557173926e-10 +/- 2.34e-38]
+PASS d=3 I_main>0.08670607416 I_base<0.0274385655
+test_triples.py
+Arithmetic checks passed.
+finite_audit.py
+{
+  "absolute_tolerance": "1E-49",
+  "decimal_precision": 70,
+  "diagnostic_only": true,
+  "results": [
+    {
+      "constructed_clouds": 2,
+      "dimension": 2,
+      "edges_per_price_rule": 7390,
+      "improved_random_clouds": 97,
+      "matching_optima": 130,
+      "negative_controls_detected": {
+        "missing_half_guard_exceeds_optimum": true,
+        "missing_half_guard_violates_edge": true,
+        "zero_price_breaks_dominance": true
+      },
+      "passed": true,
+      "random_clouds": 128,
+      "seed": 1131670,
+      "sl3_triples": 213,
+      "strictly_improved_triples": 140
+    },
+    {
+      "constructed_clouds": 2,
+      "dimension": 3,
+      "edges_per_price_rule": 7390,
+      "improved_random_clouds": 92,
+      "matching_optima": 130,
+      "negative_controls_detected": {
+        "missing_half_guard_exceeds_optimum": true,
+        "missing_half_guard_violates_edge": true,
+        "zero_price_breaks_dominance": true
+      },
+      "passed": true,
+      "random_clouds": 128,
+      "seed": 1131671,
+      "sl3_triples": 211,
+      "strictly_improved_triples": 127
+    }
+  ]
+}
+endpoint_audit.py
+2 48 (0.1577331467848963, 0.06253542190284853)
+2 96 (0.15773314678489625, 0.06253542190284775)
+3 48 (0.08670607416817709, 0.027438565155591396)
+3 96 (0.08670607416817705, 0.027438565155591347)
+3D repeat 80 0.002456837296684216
+3D repeat 160 0.002625623350824732
+3D repeat 320 0.0027138883276988453
+check_pair.py
+1050249340324544188205696120682437844084889/400000000000000000000000000000000000000000000 0.0026256233508113605
+check.py
+2.3.5
+2 270 180 0.007319449672898947
+3 160 0 0.0026256233508247322
+3 320 0 0.002713888327698846
+spatial packing 0.002923575415540484
+check_cut2.py
+16 0.002005282512578655
+32 0.002004926752926162
+64 0.0020049429922784287
+96 0.0020049435795706054
+check_cut3.py
+cases 505 maximum absolute error 1.1449174941446927e-15
+partner_audit.py partners.jsonl
+2 144 32 {'third': 7.841952382158097e-05, 'other': 4.606626511937743e-05, 'edge-near': 1.2292130210744771e-05, 'edge-far': 1.0544751207687519e-05, 'short-edge': 3.6311078777115275e-06} 0.0001509537782371022 vs 0.00015095144376444
+Participation 0.0008231810510495282 vs 0.00082308670441600
+3 144 32 {'third': 6.225892092877895e-05, 'other': 2.245691014949271e-05, 'edge-near': 1.8331445277535578e-05, 'edge-far': 5.857446591231211e-06, 'short-edge': 3.2217768251390916e-06} 0.00011212649977217754 vs 0.00011212007360566
+Participation 0.0021004972463955105 vs 0.00210049202406237
+Directed replay complete
+[
+  {
+    "dimension": 2,
+    "vertex_floor": "0.27610260361398018700",
+    "original_triple": "0.00082525440740990000",
+    "partner_increment": "0.00015095144376444000",
+    "palm_participation_floor": "0.00082308670441600",
+    "exact_directed_sum": "277078809465154527/1000000000000000000",
+    "lower_bound": "0.277078809465",
+    "reference": "0.27641072045034558830",
+    "gain": "0.00066808901465441170"
+  },
+  {
+    "dimension": 3,
+    "vertex_floor": "0.29436766574320234056",
+    "original_triple": "0.00167378274741430000",
+    "partner_increment": "0.00011212007360566000",
+    "palm_participation_floor": "0.00210049202406237",
+    "exact_directed_sum": "592307137128444601122838161073664928973/2000000000000000000000000000000000000000",
+    "lower_bound": "0.296153568564",
+    "reference": "0.29505955770000000000",
+    "gain": "0.00109401086400000000"
+  }
+]
