@@ -1,0 +1,178 @@
+{
+  "v2": {
+    "revision": "1c5c59bf62e9f159b5d1e90e9112a058f1616f49",
+    "sha256": {
+      "bounds.json": "8b9ddcd8143dd2ce2e65006e84943dbf05a5560cf19bbfd9a2f09abcfc2ddd7e",
+      "geometry.hpp": "d99c5ce6d6569008891f3f177fce054d665cf4212dde2be566047bfe989e91eb",
+      "geometry2.hpp": "16cf5d037cbba433a3ac4c50296da589ece1eb54c5294d842f2e306edf5ac624",
+      "integer.hpp": "3e795e052296da0e6233650f9cd4db2549950470fb9ec35de3e9623fb0a833e0",
+      "integer2.hpp": "dbb236194baa84c0406e8636099a4d5296962cac16dc2265645fa5b98a0641b0",
+      "planar.cpp": "9efceca0b653d4c676f8abc605598300374c4a12a11d98c1219cfe9ed9ef9c1c",
+      "spatial.cpp": "2e8f208422a4189af927616d668c909608b4df6ada264082d1d5ede7e959a111",
+      "tilted3.py": "6173c8642b24527be746df890c1c9009d01c984f3cea6cc609cc9929310a8422",
+      "verify.py": "50cec5b259a9bd2be5ff2a0b2b98da80297a72b4bb2a611a0afff72c0af389fd"
+    }
+  },
+  "planar_triples": {
+    "author": "Manan Gupta",
+    "revision": "0b5d5a5e5a6b49f776e5ce26a05ce1dcad355a47",
+    "sha256": {
+      "README.md": "fe1933610a4c742bc1bfee870c30a4b858ccfd5e9198a8b44e018494b922518e",
+      "PROOF.md": "fbe89a8b4968f4ecc02870e696d998557f7d12dd749940a72723248fe1ee7a4d",
+      "FINAL.txt": "29ebbc6a3c14a0531a4da3d26e413212de161fb42a78e4bd48907a1e157d5741"
+    },
+    "program1": [
+      "0.0008245492",
+      "0.0042954562"
+    ],
+    "program2": [
+      "0.0008243150",
+      "0.0041543086"
+    ]
+  },
+  "planar_pairs": {
+    "grid": [
+      144,
+      45,
+      144,
+      24,
+      20,
+      48,
+      15,
+      9,
+      36
+    ],
+    "denominator": 100000000000000000,
+    "events": [
+      152508035625846,
+      72077973096481,
+      25391533066654
+    ],
+    "patched_sha256": {
+      "geometry2.hpp": "61eea3c6fd39dcf4ef2dd71e222b0c25a5ed150eef41b24eb2e36a946e1c6cdc",
+      "integer2.hpp": "dbb236194baa84c0406e8636099a4d5296962cac16dc2265645fa5b98a0641b0",
+      "planar.cpp": "9efceca0b653d4c676f8abc605598300374c4a12a11d98c1219cfe9ed9ef9c1c"
+    }
+  },
+  "spatial_pairs": {
+    "grid": [
+      192,
+      60,
+      160,
+      20,
+      20,
+      44,
+      14,
+      8,
+      32
+    ],
+    "denominator": 100000000000000000,
+    "events": [
+      104866609809312,
+      83209978290694,
+      21460290052895
+    ],
+    "patched_sha256": {
+      "integer.hpp": "3e795e052296da0e6233650f9cd4db2549950470fb9ec35de3e9623fb0a833e0",
+      "geometry.hpp": "d99c5ce6d6569008891f3f177fce054d665cf4212dde2be566047bfe989e91eb",
+      "spatial.cpp": "650f4f1a26fa7890f83871be9400954919d4762e68bf1106f1c594ebd0efdfbd"
+    }
+  },
+  "spatial_repeat": {
+    "grid": [
+      128,
+      112,
+      144,
+      14,
+      24,
+      3,
+      75,
+      32,
+      3
+    ],
+    "denominator": 100000000000000000,
+    "iterations": [
+      742780644998895,
+      745035893913950,
+      745097092769123
+    ]
+  },
+  "spatial_triples": {
+    "b": 32,
+    "cells": 1413428,
+    "denominator": 100000000000000000,
+    "dimension": 3,
+    "floor": 365378453744824,
+    "m": 224,
+    "n": 384,
+    "q": 12,
+    "gamma": [
+      [
+        0,
+        10995116277760,
+        451361501704,
+        6933346887252,
+        1617361659285
+      ],
+      [
+        10995116277760,
+        21990232555520,
+        1862579797984,
+        16544203895750,
+        3856623600687
+      ],
+      [
+        21990232555520,
+        87960930222080,
+        13085343227168,
+        43314027038766,
+        14035146389473
+      ],
+      [
+        87960930222080,
+        -1,
+        2192901517558,
+        108485147273898,
+        1297860392081
+      ]
+    ]
+  },
+  "contacts": {
+    "bits": 160,
+    "denominator": 100000000000000000,
+    "grid": [
+      42,
+      52,
+      62,
+      12,
+      60,
+      8,
+      24
+    ],
+    "values": [
+      {
+        "boxes": 10868,
+        "d": 2,
+        "joint": 15084232103495,
+        "ordered": 17664113255368
+      },
+      {
+        "boxes": 10868,
+        "d": 3,
+        "joint": null,
+        "ordered": 4672329682254
+      }
+    ]
+  },
+  "components": {
+    "denominator": 100000000000000000000000,
+    "values": [
+      1023479700190817519,
+      23355079657075266
+    ]
+  },
+  "lower_bounds": [
+    "0.282626886178",
+    "0.300194487835"
+  ]
+}

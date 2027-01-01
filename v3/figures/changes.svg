@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="heading details">
+  <title id="heading">Increase in the two lower bounds</title>
+  <desc id="details">In millionths of length per site, the proposed planar improvement is about 905 and the spatial improvement is about 509. The contact estimate accounts for roughly 151 and 47 of these units.</desc>
+  <rect width="840" height="420" rx="16" fill="#F6F8F9"/>
+  <text x="35" y="44" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#173B4C">Increase in the lower bound</text>
+  <text x="35" y="79" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#425F6E">Millionths of length per site, relative to the named calculation</text>
+  <circle cx="43" cy="119" r="8" fill="#23699B" stroke="none" stroke-width="0"/>
+  <text x="62" y="126" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">Earlier terms</text>
+  <circle cx="249" cy="119" r="8" fill="#006F71" stroke="none" stroke-width="0"/>
+  <text x="268" y="126" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">Contacts</text>
+  <circle cx="416" cy="119" r="8" fill="#704681" stroke="none" stroke-width="0"/>
+  <text x="435" y="126" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">Groups of 5–9</text>
+  <circle cx="657" cy="119" r="8" fill="#B84222" stroke="none" stroke-width="0"/>
+  <text x="676" y="126" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">New exits</text>
+  <text x="35" y="172" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">2D    From Gupta, program 1</text>
+  <text x="806" y="172" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#173B4C">+904.94</text>
+  <rect x="35.000000" y="186" width="572.926251" height="31" fill="#23699B"/>
+  <rect x="607.926251" y="186" width="126.707550" height="31" fill="#006F71"/>
+  <rect x="734.633801" y="186" width="8.597229" height="31" fill="#704681"/>
+  <rect x="743.231030" y="186" width="51.914861" height="31" fill="#B84222"/>
+  <text x="35" y="247" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#425F6E">682.06  +  150.84  +  10.23  +  61.80</text>
+  <text x="35" y="296" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">3D    From Anonymous, #1800</text>
+  <text x="806" y="296" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#173B4C">+509.31</text>
+  <rect x="35.000000" y="310" width="335.346029" height="31" fill="#23699B"/>
+  <rect x="370.346029" y="310" width="39.247569" height="31" fill="#006F71"/>
+  <rect x="409.593598" y="310" width="0.196183" height="31" fill="#704681"/>
+  <rect x="409.789781" y="310" width="53.027858" height="31" fill="#B84222"/>
+  <text x="35" y="371" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#425F6E">399.22  +  46.72  +  0.23  +  63.13</text>
+  <text x="35" y="404" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#425F6E">The pieces are rounded separately. Both calculations are conditional.</text>
+</svg>

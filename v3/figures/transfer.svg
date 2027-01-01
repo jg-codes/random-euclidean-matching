@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="441" viewBox="0 0 840 441" role="img" aria-labelledby="heading details">
+  <title id="heading">How to pay for an exit of length 0.85</title>
+  <desc id="details">The proposed charge at z is 0.50. Adding 0.40 for q would exceed 0.85. Moving 0.05 of the shared 0.80 to the exit at w leaves 0.35 at q.</desc>
+  <rect width="840" height="441" rx="16" fill="#F6F8F9"/>
+  <text x="35" y="43" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#173B4C">How much of zq can the triple use?</text>
+  <path d="M57 115L176.7 115" fill="none" stroke="#173B4C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="116.85" y="103" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#173B4C">0.45</text>
+  <path d="M176.7 115L336.3 115" fill="none" stroke="#A8BBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="256.5" y="103" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#173B4C">0.60</text>
+  <path d="M336.3 115L562.4 115" fill="none" stroke="#B84222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="449.35" y="103" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#173B4C">0.85</text>
+  <path d="M562.4 115L775.2 115" fill="none" stroke="#006F71" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+  <text x="668.8" y="103" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#173B4C">0.80</text>
+  <circle cx="57" cy="115" r="7" fill="#173B4C" stroke="none" stroke-width="0"/>
+  <text x="57" y="146" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">y</text>
+  <circle cx="176.7" cy="115" r="7" fill="#173B4C" stroke="none" stroke-width="0"/>
+  <text x="176.7" y="146" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">x</text>
+  <circle cx="336.3" cy="115" r="7" fill="#173B4C" stroke="none" stroke-width="0"/>
+  <text x="336.3" y="146" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">z</text>
+  <circle cx="562.4" cy="115" r="7" fill="#006F71" stroke="none" stroke-width="0"/>
+  <text x="562.4" y="146" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">q</text>
+  <circle cx="775.2" cy="115" r="7" fill="#006F71" stroke="none" stroke-width="0"/>
+  <text x="775.2" y="146" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">w</text>
+  <text x="35" y="199" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#173B4C">What the edge would have to pay</text>
+  <text x="795" y="199" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#173B4C">Exit at w</text>
+  <text x="35" y="247" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#173B4C">Even split</text>
+  <rect x="217.00" y="221" width="243.00" height="38" fill="#23699B"/>
+  <text x="338.5" y="247" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">z    0.50</text>
+  <rect x="460.00" y="221" width="194.40" height="38" fill="#006F71"/>
+  <text x="557.2" y="247" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">q    0.40</text>
+  <text x="779" y="247" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#006F71">0.40</text>
+  <text x="35" y="324" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#173B4C">Move 0.05</text>
+  <rect x="217.00" y="298" width="243.00" height="38" fill="#23699B"/>
+  <text x="338.5" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">z    0.50</text>
+  <rect x="460.00" y="298" width="170.10" height="38" fill="#006F71"/>
+  <text x="545.05" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">q    0.35</text>
+  <text x="779" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#006F71">0.45</text>
+  <path d="M630.1 213L630.1 345" fill="none" stroke="#B84222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <text x="630.1" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#B84222">0.85 limit</text>
+  <path d="M35 390L805 390" fill="none" stroke="#A8BBC2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="35" y="423" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#425F6E">The two shares at q and w still add to 0.80.</text>
+</svg>

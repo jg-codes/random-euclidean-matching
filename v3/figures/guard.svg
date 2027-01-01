@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390" viewBox="0 0 840 390" role="img" aria-labelledby="heading details">
+  <title id="heading">A shared budget of 299</title>
+  <desc id="details">The matching edges xy and zq have lengths 200 and 299. The endpoint z and the outside point q each receive 149.5 from the second edge. The first amount includes a triple payment of 3.25.</desc>
+  <rect width="840" height="390" rx="16" fill="#F6F8F9"/>
+  <text x="37" y="45" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#173B4C">How much can the long edge pay?</text>
+  <path d="M190 292L368.75 292" fill="none" stroke="#425F6E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+  <path d="M190 292L243.06444 119.06311" fill="none" stroke="#425F6E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+  <path d="M190 292L47 292" fill="none" stroke="#173B4C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M368.75 292L305.90722 205.53156" fill="none" stroke="#006F71" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M243.06444 119.06311L305.90722 205.53156" fill="none" stroke="#B84222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="305.90722" cy="205.53156" r="5.8" fill="#FFFFFF" stroke="#173B4C" stroke-width="2"/>
+  <circle cx="190" cy="292" r="8" fill="#173B4C" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="191" y="321" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#173B4C">x</text>
+  <circle cx="47" cy="292" r="8" fill="#173B4C" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="48" y="321" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#173B4C">y</text>
+  <circle cx="368.75" cy="292" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="370.75" y="321" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#006F71">z</text>
+  <circle cx="243.06444" cy="119.06311" r="8" fill="#B84222" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="249.06444" y="97.06311" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#B84222">q</text>
+  <text x="118.5" y="276" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#173B4C">200</text>
+  <text x="279.375" y="276" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#425F6E">250</text>
+  <text x="181.53222" y="205.53156" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#425F6E">253</text>
+  <text x="348.90722" y="200.53156" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#173B4C">299</text>
+  <path d="M416 81L416 323" fill="none" stroke="#A8BBC2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="447" y="115" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#425F6E">Inside the triple</text>
+  <text x="447" y="154" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#006F71">z gets 146.25 + 3.25</text>
+  <text x="447" y="208" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#425F6E">Outside the triple</text>
+  <text x="447" y="247" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#B84222">q gets at most 149.5</text>
+  <path d="M447 271L770 271" fill="none" stroke="#A8BBC2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="447" y="313" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#173B4C">149.5 + 149.5 = 299</text>
+  <text x="420" y="365" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#425F6E">The two solid edges give the shortest pairing. Total length 499.</text>
+</svg>

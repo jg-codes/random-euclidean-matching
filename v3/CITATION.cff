@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this version with its Git commit. Computer-assisted and unrefereed. The README describes contributions and AI use."
+type: software
+title: "Who can be a neighbor? Lower bounds for random Euclidean matching in two and three dimensions"
+authors:
+  - family-names: Gast
+    given-names: Johannes
+version: "3.0.0"
+date-released: 2027-01-01
+repository-code: "https://github.com/jg-codes/random-euclidean-matching"
+keywords:
+  - Euclidean matching
+  - stochastic geometry
+  - computer-assisted proof
+  - lower bounds
